@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Earn Extra Money With Your Phone</title>
+
+<!--
+  ============================================================
+  FACEBOOK PIXEL — PASTE YOUR CODE BELOW
+  Replace YOUR_PIXEL_ID_HERE with your actual Pixel ID.
+  Get it from Meta Events Manager > Data Sources > your Pixel.
+  ============================================================
+-->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', 'YOUR_PIXEL_ID_HERE');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=YOUR_PIXEL_ID_HERE&ev=PageView&noscript=1"
+/></noscript>
+<!-- ============================================================ -->
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600;700&display=swap');
+
+  :root{
+    --ink:#13251f;
+    --paper:#faf7f1;
+    --green:#1c8f5e;
+    --green-deep:#0f5c3c;
+    --gold:#e8a63b;
+    --line: rgba(19,37,31,0.12);
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+
+  html{-webkit-text-size-adjust:100%;}
+
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Work Sans', sans-serif;
+    line-height:1.5;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}
+  }
+
+  .wrap{
+    width:100%;
+    max-width:460px;
+    padding:0 24px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+  }
+
+  header.top{
+    padding-top:32px;
+    padding-bottom:8px;
+  }
+
+  .eyebrow{
+    font-size:13px;
+    font-weight:600;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    color:var(--green-deep);
+    background:rgba(28,143,94,0.1);
+    padding:6px 14px;
+    border-radius:999px;
+    display:inline-block;
+  }
+
+  h1{
+    font-family:'Fraunces', serif;
+    font-weight:600;
+    font-size:clamp(30px, 8vw, 40px);
+    line-height:1.12;
+    letter-spacing:-0.01em;
+    margin:20px 0 14px;
+  }
+
+  h1 .accent{
+    color:var(--green);
+    font-style:italic;
+    font-weight:500;
+  }
+
+  .sub{
+    font-size:16px;
+    color:rgba(19,37,31,0.72);
+    max-width:360px;
+    margin-bottom:30px;
+  }
+
+  /* ---- Signature element: phone + chat bubble ---- */
+  .phone-scene{
+    position:relative;
+    width:180px;
+    height:180px;
+    margin-bottom:28px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  .phone{
+    width:96px;
+    height:170px;
+    background:var(--ink);
+    border-radius:20px;
+    padding:6px;
+    box-shadow:0 18px 30px -14px rgba(19,37,31,0.45);
+  }
+
+  .phone .screen{
+    width:100%;
+    height:100%;
+    background:linear-gradient(160deg, var(--green-deep), var(--green));
+    border-radius:14px;
+    position:relative;
+    overflow:hidden;
+  }
+
+  .phone .screen::after{
+    content:"";
+    position:absolute;
+    top:10px; left:50%;
+    width:28px; height:4px;
+    background:rgba(250,247,241,0.5);
+    border-radius:4px;
+    transform:translateX(-50%);
+  }
+
+  .bubble{
+    position:absolute;
+    top:14px;
+    right:-6px;
+    background:var(--paper);
+    color:var(--ink);
+    font-size:11px;
+    font-weight:600;
+    padding:8px 12px;
+    border-radius:12px 12px 12px 2px;
+    box-shadow:0 8px 16px -6px rgba(19,37,31,0.3);
+    animation:float 3.2s ease-in-out infinite;
+    white-space:nowrap;
+  }
+
+  .coin{
+    position:absolute;
+    bottom:8px;
+    left:-4px;
+    width:34px;
+    height:34px;
+    background:var(--gold);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:16px;
+    box-shadow:0 8px 14px -6px rgba(232,166,59,0.6);
+    animation:float 3.6s ease-in-out infinite 0.4s;
+  }
+
+  @keyframes float{
+    0%, 100%{ transform:translateY(0); }
+    50%{ transform:translateY(-6px); }
+  }
+
+  /* ---- Reasons row ---- */
+  .reasons{
+    display:flex;
+    gap:10px;
+    width:100%;
+    margin-bottom:28px;
+  }
+
+  .reason{
+    flex:1;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:14px;
+    padding:14px 8px;
+    font-size:12.5px;
+    font-weight:500;
+    color:rgba(19,37,31,0.85);
+  }
+
+  .reason .ic{
+    font-size:20px;
+    display:block;
+    margin-bottom:6px;
+  }
+
+  /* ---- CTA ---- */
+  .cta{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    margin-bottom:14px;
+  }
+
+  .cta a{
+    width:100%;
+    background:var(--green);
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    font-size:17px;
+    padding:17px 20px;
+    border-radius:14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    box-shadow:0 14px 24px -10px rgba(28,143,94,0.55);
+    transition:transform 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .cta a:hover{
+    transform:translateY(-2px);
+    box-shadow:0 18px 28px -10px rgba(28,143,94,0.6);
+  }
+
+  .cta a:focus-visible{
+    outline:3px solid var(--gold);
+    outline-offset:3px;
+  }
+
+  .cta svg{ width:22px; height:22px; flex-shrink:0; }
+
+  .reassure{
+    font-size:12.5px;
+    color:rgba(19,37,31,0.55);
+    margin-bottom:36px;
+  }
+
+  footer{
+    padding-bottom:28px;
+    font-size:11.5px;
+    color:rgba(19,37,31,0.4);
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <header class="top">
+    <span class="eyebrow">For Students &amp; Side Hustlers</span>
+  </header>
+
+  <h1>Earn extra money <span class="accent">with your phone</span></h1>
+  <p class="sub">Simple, phone-based income ideas — explained one-on-one, straight from WhatsApp.</p>
+
+  <div class="phone-scene" aria-hidden="true">
+    <div class="phone">
+      <div class="screen"></div>
+    </div>
+    <div class="bubble">Hi! I want to start 👋</div>
+    <div class="coin">📱</div>
+  </div>
+
+  <div class="reasons">
+    <div class="reason"><span class="ic">🎓</span>Made for students</div>
+    <div class="reason"><span class="ic">💸</span>Low income friendly</div>
+    <div class="reason"><span class="ic">💬</span>Real answers, no bots</div>
+  </div>
+
+  <div class="cta">
+    <a href="https://wa.me/237652494160?text=Hi%2C%20I%20saw%20your%20ad%20and%20I%27d%20like%20to%20know%20how%20to%20start%20earning%20from%20my%20phone." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.02 2C6.5 2 2 6.48 2 12c0 1.85.5 3.58 1.36 5.07L2 22l5.08-1.33A9.96 9.96 0 0 0 12.02 22C17.54 22 22 17.52 22 12S17.54 2 12.02 2zm5.85 14.14c-.25.7-1.45 1.34-2 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.68-.63-2.96-1.28-4.89-4.25-5.04-4.45-.15-.2-1.2-1.6-1.2-3.05 0-1.45.76-2.16 1.03-2.46.27-.3.6-.37.8-.37.2 0 .4 0 .58.01.19.01.44-.07.68.52.25.6.85 2.08.92 2.23.07.15.12.33.02.53-.1.2-.15.32-.3.5-.15.18-.31.4-.44.53-.15.15-.3.31-.13.6.17.3.76 1.26 1.64 2.04 1.13 1 2.08 1.32 2.38 1.47.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.66-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.08.13.08.75-.17 1.45z"/></svg>
+      Chat With Us on WhatsApp
+    </a>
+  </div>
+
+  <p class="reassure">Free to ask. No obligation.</p>
+
+  <footer>Message goes straight to WhatsApp — nothing is charged here.</footer>
+
+</div>
+
+</body>
+</html>
